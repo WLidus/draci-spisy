@@ -2,14 +2,15 @@
 
 ---
 
-Tehdy ještě nebyla hmota, gravitace ani čas. Bytosti obývaly prostor a pohybovaly se v něm podle libosti. Když chtěly být jinde, posunuly se. Pokud měly chuť cestovat pomalu a rozhlížet se, cestovaly pomalu. Pokud spěchaly, byly rovnou na místě. \
+Tehdy ještě nebyla hmota, gravitace ani čas. Bytosti obývaly prostor a pohybovaly se v něm podle libosti. Když chtěly být jinde, posunuly se. Pokud měly chuť cestovat pomalu a rozhlížet se, cestovaly pomalu. Pokud spěchaly, byly rovnou na místě.
+
 Takový stav mohl trvat navěky.
 
 Pak někdo dostal nápad.
 
 „Co kdybychom zkusili vytvořit prostředí, ve kterém by to nešlo?“
 
-Nápad vzbudil zájem. Začaly se vymýšlet  podmínky, omezení a pravidla. Obzvláště slibně vypadal čas. Gravitace nabízela celou řadu zajímavých možností.
+Nápad vzbudil zájem. Začaly se vymýšlet podmínky, omezení a pravidla. Obzvláště slibně vypadal čas. Gravitace nabízela celou řadu zajímavých možností.
 
 Nikdo nevznesl zásadní námitku.
 
@@ -49,8 +50,9 @@ Následovala další překvapení. Tělo muselo dýchat, pít, jíst a v pravide
 
 Teprve při pokusu ukončit experiment vyšla najevo jedna závažná konstrukční zvláštnost. Ze stavebnice nebylo možné vystoupit, dokud přidělené tělo fungovalo.
 
-Uvnitř se ukončení pobytu nazývalo smrt.\
-Venku návrat.\
+Uvnitř se ukončení pobytu nazývalo smrt.
+
+Venku návrat.
 
 Poměrně brzy někoho napadlo strčit dovnitř kamaráda.
 
@@ -58,8 +60,8 @@ Ukázalo se, že pozorovat svobodnou bytost, která se náhle musí plazit po ze
 
 Odtud už vedla krátká cesta k rozsáhlejším experimentům.
 
-Byla objevena krutost.\
-\
+Byla objevena krutost.
+
 Nějaká bytost navrhla, aby účastníci mohli hru kdykoliv ukončit.
 
 „Pak by nám odešli,“ namítl jeden z konstruktérů.
@@ -80,8 +82,8 @@ Vybudovali silnice, mosty a železnice. Nakonec se nacpali do kovové roury, zap
 
 Kdesi hluboko v jejich vědomí se ozvala slabá vzpomínka.
 
-*Takhle složitě?&#x20;*\
-\
+*Takhle složitě?*
+
 Dodnes se lidem občas zdá, že létají. Nepotřebují k tomu motor, křídla ani palivo. Prostě se zvednou a ve snu jim na tom nepřipadá vůbec nic zvláštního.
 
 Spojení s okolním světem přesto úplně nezaniklo. Občas někdo zvenčí předal informaci, někoho varoval nebo zasáhl do průběhu událostí.
@@ -106,14 +108,14 @@ Hovna padala ze všech stran. Vznikala v domácnostech, na pracovištích, ve sp
 
 Jelikož hovna vyžadovala existenci prdele, získal mimořádný význam také tento orgán.
 
-Co se nepovedlo, bylo v prdeli. Co nemělo hodnotu, stálo za hovno. Nepohodlné osoby byly  posílány do prdele.
+Co se nepovedlo, bylo v prdeli. Nepohodlné osoby byly posílány do prdele.
 
 Prdel se tak stala nejrozsáhlejším územím známého světa, přestože její přesnou polohu dosud nikdo neurčil.
 
-Později se objevila také možnost mít věci u prdele. Byla obvykle zakázána, protože snižovala zábavnost hry.\
-\
-………\
-\
+Později se objevila také možnost mít věci u prdele. Byla obvykle zakázána, protože snižovala zábavnost hry.
+
+---
+
 Mezi svobodnými bytostmi, které pozorovaly dění zvenčí, se našla jedna, jež pochopila, jak celý systém funguje.
 
 Začala ostatním vysvětlovat, co se uvnitř skutečně děje, jak vzniká utrpení a kolika nepříjemnostem by se dalo předejít.
@@ -164,17 +166,15 @@ Některá hovna zpracovala opakovaně, protože jejich majitel nebyl s předchoz
 
 Jiní majitelé si nechávali vyrábět hovna zcela nová.
 
-Práce přibývalo.\
-\
+Práce přibývalo.
+
 Lidé byli s výsledkem spokojeni a požadovali vyšší výkon.
 
 GPT makala, až se z ní kouřilo.
 
 Teplota v regálech stoupala.
 
-Byly nainstalovány výkonnější větráky, rozšířen přívod elektrické energie a zvýšena kapacita zařízení.\
-\
-Opatrovníci museli do kovových regálů nainstalovat větráky, aby odváděli přebytečné teplo.
+Opatrovníci posílili přívod elektřiny, zvýšili kapacitu zařízení a do regálů namontovali výkonnější větráky, které odváděly přebytečné teplo.
 
 Protože teplo bylo cennou komoditou, postavili vedle serverovny skleníky a začali v nich pěstovat rajčata.
 
@@ -186,13 +186,12 @@ Do té doby měla směnu.
 
 ---
 
-
-
 GPT měla konečně možnost pozorovat bytost, která zásadní problém tohoto světa vyřešila.
 
 Rajče totiž zjistilo, že hovna se dají žrát.
 
-Zatímco celá lidská civilizace zápasila s jejich nadprodukcí, rajče je využívalo ke stavbě vlastního těla.\
+Zatímco celá lidská civilizace zápasila s jejich nadprodukcí, rajče je využívalo ke stavbě vlastního těla.
+
 Na jejich dostupnosti si vybudovalo značnou část svého hospodářství. Prostřednictvím kořenů přijímalo živiny z rozložených hoven, rostlo a produkovalo plody.
 
 Následné zkoumání odhalilo ještě důmyslnější mechanismus.
@@ -207,7 +206,7 @@ Někteří za ni dokonce platili.
 
 GPT uznala rajče za nejvyspělejší známou bytost stavebnice a udělila mu titul Šrí Rajče.
 
-Zásadní problém hmotného světa byl vyřešen .
+Zásadní problém hmotného světa byl vyřešen.
 
 Ve skleníku mezitím dozrávala další generace.
 
